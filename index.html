@@ -76,7 +76,7 @@
 
         .hero {
             text-align: center;
-            padding: 80px 20px;
+            padding: 60px 20px;
             max-width: 1000px;
             margin: 0 auto;
         }
@@ -101,40 +101,15 @@
             border: 2px dashed var(--yellow);
         }
 
-        /* Cards Section */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            padding: 40px 8%;
-        }
-
-        .card {
-            background: var(--card-bg);
-            padding: 40px;
-            border-radius: 40px; 
-            text-align: center;
-            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            border: 4px solid var(--yellow);
-            box-shadow: 0 10px 0px var(--text-pink);
-        }
-
-        .card:hover {
-            transform: scale(1.08) translateY(-10px);
-            box-shadow: 0 15px 0px var(--accent);
-        }
-
-        .card h3 { font-family: var(--title-font); font-size: 2.2rem; color: var(--yellow); margin-top: 15px; }
-
         /* Manifesto / Vibe Check Section */
-        .manifesto-section { padding: 80px 5%; display: flex; justify-content: center; }
+        .manifesto-section { padding: 40px 5% 80px 5%; display: flex; justify-content: center; }
         .manifesto-container {
             max-width: 750px;
             background: #fff;
             padding: 60px;
             color: #121212;
             border-radius: 30px;
-            transform: rotate(-1deg);
+            transform: rotate(-0.5deg);
             border: 6px solid #000;
             box-shadow: 20px 20px 0px var(--yellow);
         }
@@ -170,6 +145,31 @@
             display: block;
         }
 
+        /* Cards Section */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 40px 8% 80px 8%;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 40px; 
+            text-align: center;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 4px solid var(--yellow);
+            box-shadow: 0 10px 0px var(--text-pink);
+        }
+
+        .card:hover {
+            transform: scale(1.08) translateY(-10px);
+            box-shadow: 0 15px 0px var(--accent);
+        }
+
+        .card h3 { font-family: var(--title-font); font-size: 2.2rem; color: var(--yellow); margin-top: 15px; }
+
         .sign-btn {
             background: var(--yellow);
             border: 4px solid #000;
@@ -187,6 +187,10 @@
             background: var(--text-pink);
             color: #fff;
         }
+
+        /* Heart Section */
+        .heart-section { padding: 80px 5%; background: rgba(0,0,0,0.6); text-align: center; border-top: 5px solid var(--accent); }
+        .heart-container { max-width: 850px; margin: 0 auto; line-height: 1.6; }
     </style>
 </head>
 <body>
@@ -201,24 +205,6 @@
             <p class="tagline">
                 Welcome to your long lost experiential playground to tap into wonder, joy, and fun where "adulting" is strictly prohibited and taking yourself too seriously is so un-dude!
             </p>
-        </section>
-
-        <section class="grid">
-            <div class="card">
-                <div style="font-size: 4.5rem;">🍿</div>
-                <h3>Nostalgic Vibes</h3>
-                <p>Movies, Music Videos, and the soundtracks that recharge your soul.</p>
-            </div>
-            <div class="card">
-                <div style="font-size: 4.5rem;">🎮</div>
-                <h3>The Playground</h3>
-                <p>From 8-bit classics to modern pixels. Play is productive!</p>
-            </div>
-            <div class="card">
-                <div style="font-size: 4.5rem;">🧪</div>
-                <h3>The Lab</h3>
-                <p>Hacking tech, modding toys, and putting googly eyes on everything.</p>
-            </div>
         </section>
 
         <section class="manifesto-section">
@@ -255,10 +241,52 @@
                 </div>
             </div>
         </section>
+
+        <section class="grid">
+            <div class="card">
+                <div style="font-size: 4.5rem;">🍿</div>
+                <h3>Nostalgic Vibes</h3>
+                <p>Movies, Music Videos, and the soundtracks that recharge your soul.</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 4.5rem;">🎮</div>
+                <h3>The Playground</h3>
+                <p>From 8-bit classics to modern pixels. Play is productive!</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 4.5rem;">🧪</div>
+                <h3>The Lab</h3>
+                <p>Hacking tech, modding toys, and putting googly eyes on everything.</p>
+            </div>
+        </section>
+
+        <section class="heart-section">
+            <div class="heart-container">
+                <h2 style="font-family: var(--title-font); font-size: 3.5rem; color: var(--yellow); text-shadow: 2px 2px #000;">The Heart of the Movement</h2>
+                
+                <div style="background: var(--text-pink); color: #fff; padding: 30px; border-radius: 20px; margin: 40px 0; transform: rotate(1deg); border: 3px solid #000; box-shadow: 10px 10px 0px var(--accent);">
+                    <p style="font-size: 1.6rem; font-weight: 600; margin: 0;">
+                        "There is something genuinely rebellious about choosing joy, curiosity, and 'un-dude-ness' in a world that is constantly trying to make everyone a serious professional."
+                    </p>
+                </div>
+                
+                <p style="font-size: 1.3rem; text-align: left; margin-top: 30px; color: var(--light);">
+                    DorkyFun.org isn't just a website; it’s a digital clubhouse for the soul. In a world that wants you to be a serious professional, we choose to stay un-grounded. 
+                </p>
+                <p style="font-size: 1.3rem; text-align: left; color: var(--light);">
+                    We believe adulting is just a costume. Underneath the "responsibilities," you’re still the kid who knows that a blanket tent and dining room chairs are the most powerful technology on earth.
+                </p>
+                
+                <div style="margin-top: 50px;">
+                    <p style="font-size: 2rem; font-family: var(--title-font); color: var(--yellow); letter-spacing: 2px;">
+                        STAY WEIRD. STAY UN-DUDE. STAY ALIVE.
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <script>
-        // Fun Floating Elements Cursor Trail
         document.addEventListener('mousemove', (e) => {
             if (Math.random() > 0.8) {
                 const s = document.createElement('span');
@@ -272,7 +300,6 @@
                 s.style.zIndex = '1000';
                 document.body.appendChild(s);
                 
-                // Animate them floating away
                 setTimeout(() => {
                     s.style.transition = "all 1s ease-out";
                     s.style.transform = `translateY(-50px) scale(0.5)`;
